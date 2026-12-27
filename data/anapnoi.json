@@ -8,6 +8,12 @@
     "percentToQualify": "100",
     "password": "Free to copy",
     "records": [
+        {
+            "user": "Wyvv3rn",
+            "link": "https://youtu.be/3NFzq1_3jtU",
+            "percent": 100,
+            "hz": 60
+        }
     ],
     "inwhatpack": ["waveexpert"]
 }
